@@ -22,7 +22,7 @@
 
 <div align="center">
   
- <p align="center"> ${\textsf{\color{#45424f}c + h enc ^_^  ships int freely! }}$  </sub>
+ <p align="center"> ${\textsf{\color{#45424f}c + h enc   ships int freely! }}$  </sub>
 
 <img
   src="https://github.com/user-attachments/assets/28f53a92-d99f-445a-b143-2727fcd8c1cf"  
