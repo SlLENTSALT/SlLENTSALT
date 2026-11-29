@@ -37,4 +37,4 @@ $\text{\color{#41327d}།˚̣̣̣　  }$ $\text{\color{#4f3c87}my}$ $\text{\colo
 <p align="center">
  </a> <a href="https://tonystark.atabook.org/"> <img src="https://files.catbox.moe/mqnp3d.png" width="30%" height="30%"/></img></a>
  ㅤㅤㅤ  
-</a> <a href="https://fluffle.cc/arcreactor"> <img src="https://files.catbox.moe/mdrcfw.png" width="30%" height="30%"/></img></a>
+</a> <a href="https://letsilencereign"> <img src="https://files.catbox.moe/mdrcfw.png" width="30%" height="30%"/></img></a>
