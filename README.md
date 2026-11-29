@@ -10,7 +10,7 @@
 <br />
 <br />
 
-![](https://komarev.com/ghpvc/?username=bigguykoi&color=3f3744&label=ㅤㅤ𓈒ㅤknightsㅤ‧̥　ㅤㅤ&style=plastic)
+![](https://komarev.com/ghpvc/?username=bigguykoi&color=8768ad&label=ㅤㅤ𓈒ㅤknightsㅤ‧̥　ㅤㅤ&style=plastic)
 
 <img align="center" src="https://files.catbox.moe/jgf5oj.png" height="50%" width="50%">
 
