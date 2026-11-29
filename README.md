@@ -1,36 +1,34 @@
 <div align="center">
+  
+  <br />
+<br />
+  
+<img align="center" src="https://files.catbox.moe/t5pnes.webp">
+
+<br />
+<br />
 <br />
 <br />
 
 ![](https://komarev.com/ghpvc/?username=bigguykoi&color=3f3744&label=ㅤㅤ𓈒ㅤknightsㅤ‧̥　ㅤㅤ&style=plastic)
-<br />
 
-<img
-  src="https://github.com/user-attachments/assets/f663bd2b-f232-411f-97cf-ffa30154adb4"  
-  width="750"
-/>
-
-<br />
+<img align="center" src="https://files.catbox.moe/jgf5oj.png" height="50%" width="50%">
 
 
-<img
-  src="https://github.com/user-attachments/assets/fb2ed285-bf02-4170-9cc5-66ab3f0ff953"  
-  width="700"
-/> 
+
+<img align="center" src="https://files.catbox.moe/p8ipjy.png">
 
 <br />
+<br />
 
-<div align="center">
-  
- <p align="center"> ${\textsf{\color{#45424f}c + h enc   ships int freely! }}$  </sub>
+<img align="center" src="https://files.catbox.moe/t5pnes.webp">
 
-<img
-  src="https://github.com/user-attachments/assets/28f53a92-d99f-445a-b143-2727fcd8c1cf"  
-  width="500"
-/> 
+<img align="center" src="https://files.catbox.moe/b99rn0.gif">
 
+<br />
+<br />
 
-<img
-  src="https://github.com/user-attachments/assets/3f308dfc-57d9-4006-b210-0fcb646a56ee"  
-  width="750"
-/>
+<p align="center">
+ </a> <a href="https://fluffle.cc/arcreactor"> <img src="https://files.catbox.moe/mqnp3d.png" width="30%" height="30%"/></img></a>
+ ㅤㅤㅤ  
+</a> <a href="https://fluffle.cc/arcreactor"> <img src="https://files.catbox.moe/mdrcfw.png" width="30%" height="30%"/></img></a>
