@@ -23,7 +23,13 @@
 
 <img align="center" src="https://files.catbox.moe/t5pnes.webp">
 
+<br />
+
 <img align="center" src="https://files.catbox.moe/b99rn0.gif" height="60%" width="60%">
+
+<br />
+
+$\text{\color{#261c6b}l𝔦}$ $\text{\color{#7b5fa2}𝔦𝔫}$ $\text{\color{#8b836d}ks}$
 
 <br />
 <br />
