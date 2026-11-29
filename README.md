@@ -29,7 +29,7 @@
 
 <br />
 
-$\text{\color{#4f3c87}l}$$\text{\color{#644d95}𝔦𝔫}$$\text{\color{#846a9f}ks}$
+$\text{\color{#41327d}།˚̣̣̣　  }$ $\text{\color{#4f3c87}my}$ $\text{\color{#644d95}l𝔦𝔫ks}$ $\text{\color{#7b6397} 𓈒ᣟ݂ ݂ᣟ ͜ ͜　}$
 
 <br />
 <br />
