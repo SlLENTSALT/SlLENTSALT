@@ -29,7 +29,9 @@
 
 <br />
 
-$\text{\color{#261c6b}l𝔦}$ $\text{\color{#7b5fa2}𝔦𝔫}$ $\text{\color{#8b836d}ks}$
+$\text{\color{#58438d}l𝔦}$
+$\text{\color{#644d95}𝔦𝔫}$
+$\text{\color{#846a9f}ks}$
 
 <br />
 <br />
