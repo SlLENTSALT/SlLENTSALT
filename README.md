@@ -23,7 +23,7 @@
 
 <img align="center" src="https://files.catbox.moe/t5pnes.webp">
 
-<img align="center" src="https://files.catbox.moe/b99rn0.gif">
+<img align="center" src="https://files.catbox.moe/b99rn0.gif" height="60%" width="60%">
 
 <br />
 <br />
